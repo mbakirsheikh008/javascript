@@ -317,6 +317,195 @@ q:6
 q:7
 //hai nhi assignment mein
 
+// Q1. Empty array using literal notation
+var studentNames1 = [];
+
+
+// Q2. Empty array using object notation
+var studentNames2 = new Array();
+
+
+// Q3. Strings array
+var stringArray = ["Ali", "Ahmed", "Sara"];
+
+
+// Q4. Numbers array
+var numberArray = [10, 20, 30, 40, 50];
+
+
+// Q5. Boolean array
+var booleanArray = [true, false, true];
+
+
+// Q6. Mixed array
+var mixedArray = ["Bakir", 20, true, 75.5];
+
+
+// Q7. Education qualifications
+var qualifications = ["SSC", "HSC", "BCS", "BS", "BCOM", "MS", "M. Phil.", "PhD"];
+
+document.write("<h3>Qualifications:</h3>");
+
+for (var i = 0; i < qualifications.length; i++) {
+    document.write((i + 1) + ") " + qualifications[i] + "<br>");
+}
+
+
+// Q8. Student names, scores and percentages
+var students = ["Michael", "John", "Tony"];
+var scores = [320, 230, 480];
+var totalMarks = 500;
+
+for (var i = 0; i < students.length; i++) {
+    var percentage = (scores[i] / totalMarks) * 100;
+
+    document.write(
+        "Score of " + students[i] + " is " + scores[i] +
+        ". Percentage: " + percentage + "%<br>"
+    );
+}
+
+
+// Q9. Colors array
+var colors = ["Red", "Green", "Blue"];
+
+document.write("<h3>Original Colors: " + colors + "</h3>");
+
+
+// Q9(a). Add color at beginning
+var colorStart = prompt("Enter a color to add at beginning:");
+
+if (colorStart !== null && colorStart !== "") {
+    colors.unshift(colorStart);
+}
+
+document.write("Updated Colors: " + colors + "<br>");
+
+
+// Q9(b). Add color at end
+var colorEnd = prompt("Enter a color to add at end:");
+
+if (colorEnd !== null && colorEnd !== "") {
+    colors.push(colorEnd);
+}
+
+document.write("Updated Colors: " + colors + "<br>");
+
+
+// Q9(c). Add two colors at beginning
+colors.unshift("Purple", "Yellow");
+
+document.write("Updated Colors: " + colors + "<br>");
+
+
+// Q9(d). Delete first color
+colors.shift();
+
+document.write("Updated Colors: " + colors + "<br>");
+
+
+// Q9(e). Delete last color
+colors.pop();
+
+document.write("Updated Colors: " + colors + "<br>");
+
+
+// Q9(f). Add color at desired index
+var addIndex = Number(prompt("Enter index:"));
+var addColor = prompt("Enter color name:");
+
+if (Number.isInteger(addIndex) && addIndex >= 0 &&
+    addIndex <= colors.length && addColor !== null && addColor !== "") {
+    colors.splice(addIndex, 0, addColor);
+}
+
+document.write("Updated Colors: " + colors + "<br>");
+
+
+// Q9(g). Delete colors from desired index
+var deleteIndex = Number(prompt("Enter index to delete:"));
+var deleteCount = Number(prompt("How many colors to delete?"));
+
+if (Number.isInteger(deleteIndex) && Number.isInteger(deleteCount) &&
+    deleteIndex >= 0 && deleteCount >= 0 && deleteIndex < colors.length) {
+    colors.splice(deleteIndex, deleteCount);
+}
+
+document.write("Final Colors: " + colors + "<br>");
+
+
+// Q10. Sort student scores in ascending order
+var studentScores = [320, 230, 480, 120];
+
+document.write("Scores of Students: " + studentScores + "<br>");
+
+studentScores.sort(function(a, b) {
+    return a - b;
+});
+
+document.write("Ordered Scores: " + studentScores + "<br>");
+
+
+// Q11. Copy 3 array elements from cities
+var cities = ["Karachi", "Lahore", "Islamabad", "Quetta", "Peshawar"];
+
+var selectedCities = cities.slice(2, 4);
+
+document.write("Cities List: " + cities + "<br>");
+document.write("Selected Cities: " + selectedCities + "<br>");
+
+
+// Q12. Create a single string using join()
+var arr = ["This ", " is ", " my ", " cat"];
+
+var singleString = arr.join("");
+
+document.write("Array: " + arr + "<br>");
+document.write("String: " + singleString + "<br>");
+
+
+// Q13. FIFO (First In First Out)
+var fifoArray = [];
+
+fifoArray.push("First", "Second", "Third", "Fourth");
+
+document.write("Q13 FIFO:<br>");
+document.write("Array: " + fifoArray + "<br>");
+
+while (fifoArray.length > 0) {
+    document.write("Out: " + fifoArray.shift() + "<br>");
+}
+
+
+// Q14. LIFO (Last In First Out)
+var lifoArray = [];
+
+lifoArray.push("keyboard", "mouse", "printer", "monitor");
+
+document.write("Q14 LIFO:<br>");
+document.write("Devices: keyboard, mouse, printer, monitor<br>");
+
+while (lifoArray.length > 0) {
+    document.write("Out: " + lifoArray.pop() + "<br>");
+}
+
+
+// Q15. Phone manufacturers dropdown using document.write()
+var manufacturers = ["Apple", "Samsung", "Motorola", "Nokia", "Sony", "Haier"];
+
+document.write("<h3>Phone Manufacturers:</h3>");
+
+document.write("<select>");
+
+for (var i = 0; i < manufacturers.length; i++) {
+    document.write(
+        "<option value='" + manufacturers[i] + "'>" +
+        manufacturers[i] +
+        "</option>"
+    );
+}
+
+document.write("</select>");
 
 
 
