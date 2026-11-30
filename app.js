@@ -508,7 +508,252 @@ for (var i = 0; i < manufacturers.length; i++) {
 document.write("</select>");
 
 
+// Q1. Declare and initialize an empty multidimensional array
 
+var emptyMultiArray = [[], []];
+
+document.write("<h3>Q1. Empty Multidimensional Array</h3>");
+document.write(JSON.stringify(emptyMultiArray) + "<br>");
+
+
+// Q2. Multidimensional array representing the given matrix
+
+var matrix = [
+    [0, 1, 2, 3],
+    [1, 0, 1, 2],
+    [2, 1, 0, 1]
+];
+
+document.write("<h3>Q2. Matrix</h3>");
+
+for (var i = 0; i < matrix.length; i++) {
+
+    for (var j = 0; j < matrix[i].length; j++) {
+        document.write(matrix[i][j] + " ");
+    }
+
+    document.write("<br>");
+}
+
+
+// Q3. Print numeric counting from 1 to 10
+
+document.write("<h3>Q3. Counting</h3>");
+
+for (var i = 1; i <= 10; i++) {
+    document.write(i + "<br>");
+}
+
+
+// Q4. Multiplication table using user input
+
+var tableNumber = Number(prompt("Enter a number to show its multiplication table:"));
+
+var tableLength = Number(prompt("Enter length of multiplication table:"));
+
+document.write("<h3>Q4. Multiplication Table of " + tableNumber + "</h3>");
+
+document.write("Length: " + tableLength + "<br><br>");
+
+if (Number.isFinite(tableNumber) && Number.isInteger(tableLength) && tableLength > 0) {
+
+    for (var i = 1; i <= tableLength; i++) {
+
+        document.write(
+            tableNumber + " x " + i + " = " +
+            (tableNumber * i) + "<br>"
+        );
+
+    }
+
+} else {
+    document.write("Please enter a valid number and positive table length.");
+}
+
+
+// Q5. Print fruits using for loop
+
+var fruits = ["apple", "banana", "mango", "orange", "strawberry"];
+
+document.write("<h3>Q5. Fruits</h3>");
+
+for (var i = 0; i < fruits.length; i++) {
+    document.write(fruits[i] + "<br>");
+}
+
+document.write("<br>");
+
+for (var i = 0; i < fruits.length; i++) {
+
+    document.write(
+        "Element at index " + i + " is " + fruits[i] + "<br>"
+    );
+
+}
+
+
+// Q6. Generate the following series
+
+document.write("<h3>Q6. Series</h3>");
+
+
+// Q6(a). Counting 1 to 15
+
+document.write("<b>Counting:</b><br>");
+
+for (var i = 1; i <= 15; i++) {
+
+    document.write(i + (i < 15 ? ", " : ""));
+
+}
+
+document.write("<br><br>");
+
+
+// Q6(b). Reverse counting 10 to 1
+
+document.write("<b>Reverse Counting:</b><br>");
+
+for (var i = 10; i >= 1; i--) {
+
+    document.write(i + (i > 1 ? ", " : ""));
+
+}
+
+document.write("<br><br>");
+
+
+// Q6(c). Even numbers 0 to 20
+
+document.write("<b>Even:</b><br>");
+
+for (var i = 0; i <= 20; i += 2) {
+
+    document.write(i + (i < 20 ? ", " : ""));
+
+}
+
+document.write("<br><br>");
+
+
+// Q6(d). Odd numbers 1 to 19
+
+document.write("<b>Odd:</b><br>");
+
+for (var i = 1; i <= 19; i += 2) {
+
+    document.write(i + (i < 19 ? ", " : ""));
+
+}
+
+document.write("<br><br>");
+
+
+// Q6(e). Series 2k to 20k
+
+document.write("<b>Series:</b><br>");
+
+for (var i = 2; i <= 20; i += 2) {
+
+    document.write(i + "k" + (i < 20 ? ", " : ""));
+
+}
+
+document.write("<br>");
+
+
+// Q7. Search bakery item using user input
+
+var bakeryItems = ["cake", "apple pie", "cookie", "chips", "patties"];
+
+var userItem = prompt(
+    "Welcome to ABC Bakery. What do you want to order sir/ma'am?"
+);
+
+document.write("<h3>Q7. Bakery Search</h3>");
+
+if (userItem !== null) {
+
+    var itemIndex = bakeryItems.indexOf(userItem.toLowerCase());
+
+    if (itemIndex !== -1) {
+
+        document.write(
+            userItem + " is available at index " +
+            itemIndex + " in our bakery."
+        );
+
+    } else {
+
+        document.write(
+            "We are sorry. " + userItem +
+            " is not available in our bakery."
+        );
+
+    }
+
+} else {
+
+    document.write("Search cancelled.");
+
+}
+
+
+// Q8. Identify the largest number in the given array
+
+var A = [24, 53, 78, 91, 12];
+
+var largestNumber = A[0];
+
+for (var i = 1; i < A.length; i++) {
+
+    if (A[i] > largestNumber) {
+
+        largestNumber = A[i];
+
+    }
+
+}
+
+document.write("<h3>Q8. Largest Number</h3>");
+
+document.write("Array items: " + A + "<br>");
+
+document.write("The largest number is " + largestNumber + "<br>");
+
+
+// Q9. Identify the smallest number in the given array
+
+var B = [24, 53, 78, 91, 12];
+
+var smallestNumber = B[0];
+
+for (var i = 1; i < B.length; i++) {
+
+    if (B[i] < smallestNumber) {
+
+        smallestNumber = B[i];
+
+    }
+
+}
+
+document.write("<h3>Q9. Smallest Number</h3>");
+
+document.write("Array items: " + B + "<br>");
+
+document.write("The smallest number is " + smallestNumber + "<br>");
+
+
+// Q10. Print multiples of 5 ranging from 1 to 100
+
+document.write("<h3>Q10. Multiples of 5</h3>");
+
+for (var i = 5; i <= 100; i += 5) {
+
+    document.write(i + (i < 100 ? ", " : ""));
+
+}
 
 
 
