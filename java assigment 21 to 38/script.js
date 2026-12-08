@@ -632,3 +632,275 @@ console.log("Late Payment Surcharge: " + latePaymentSurcharge.toFixed(2));
 
 console.log("Gross Amount Payable (after Due Date): " + grossAmount.toFixed(2));
 */
+
+// ASSIGNMENT 35-38
+// JAVASCRIPT FUNCTIONS
+
+
+/* Q1
+function showDateTime() {
+    var currentDate = new Date();
+    console.log(currentDate);
+}
+
+showDateTime();
+*/
+
+
+/* Q2
+function greetUser(firstName, lastName) {
+    var fullName = firstName + " " + lastName;
+    alert("Hello " + fullName);
+}
+
+var firstName = prompt("Enter your first name:");
+var lastName = prompt("Enter your last name:");
+
+greetUser(firstName, lastName);
+*/
+
+
+/* Q3
+function addNumbers(num1, num2) {
+    return num1 + num2;
+}
+
+var number1 = +prompt("Enter first number:");
+var number2 = +prompt("Enter second number:");
+
+var sum = addNumbers(number1, number2);
+
+console.log("Sum: " + sum);
+*/
+
+
+/* Q4
+function calculator(num1, num2, operator) {
+
+    if (operator === "+") {
+        return num1 + num2;
+    }
+
+    else if (operator === "-") {
+        return num1 - num2;
+    }
+
+    else if (operator === "*") {
+        return num1 * num2;
+    }
+
+    else if (operator === "/") {
+        return num1 / num2;
+    }
+
+    else if (operator === "%") {
+        return num1 % num2;
+    }
+
+    else {
+        return "Invalid Operator";
+    }
+}
+
+var num1 = +prompt("Enter first number:");
+var num2 = +prompt("Enter second number:");
+var operator = prompt("Enter operator:");
+
+console.log(calculator(num1, num2, operator));
+*/
+
+
+/* Q5
+function square(number) {
+    return number * number;
+}
+
+var number = +prompt("Enter a number:");
+
+console.log("Square: " + square(number));
+*/
+
+
+/* Q6
+function factorial(number) {
+
+    var result = 1;
+
+    for (var i = 1; i <= number; i++) {
+        result = result * i;
+    }
+
+    return result;
+}
+
+var number = +prompt("Enter a number:");
+
+console.log("Factorial: " + factorial(number));
+*/
+
+
+/* Q7
+function counting(start, end) {
+
+    for (var i = start; i <= end; i++) {
+        console.log(i);
+    }
+
+}
+
+var start = +prompt("Enter starting number:");
+var end = +prompt("Enter ending number:");
+
+counting(start, end);
+*/
+
+
+/* Q8
+function calculateHypotenuse(base, perpendicular) {
+
+    function calculateSquare(number) {
+        return number * number;
+    }
+
+    var baseSquare = calculateSquare(base);
+    var perpendicularSquare = calculateSquare(perpendicular);
+
+    var hypotenuse = Math.sqrt(baseSquare + perpendicularSquare);
+
+    return hypotenuse;
+}
+
+var base = +prompt("Enter base:");
+var perpendicular = +prompt("Enter perpendicular:");
+
+console.log(calculateHypotenuse(base, perpendicular));
+*/
+
+
+/* Q9
+function calculateArea(width, height) {
+    return width * height;
+}
+
+// Arguments as values
+
+console.log(calculateArea(10, 20));
+
+// Arguments as variables
+
+var width = 15;
+var height = 25;
+
+console.log(calculateArea(width, height));
+*/
+
+
+/* Q10
+function checkPalindrome(str) {
+
+    var reverseString = str.split("").reverse().join("");
+
+    if (str === reverseString) {
+        return "Palindrome";
+    }
+
+    else {
+        return "Not a Palindrome";
+    }
+
+}
+
+var word = prompt("Enter a word:");
+
+console.log(checkPalindrome(word));
+*/
+
+
+/* Q11
+function capitalizeWords(str) {
+
+    var words = str.split(" ");
+
+    for (var i = 0; i < words.length; i++) {
+
+        words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1);
+
+    }
+
+    return words.join(" ");
+}
+
+var sentence = "the quick brown fox";
+
+console.log(capitalizeWords(sentence));
+*/
+
+
+/* Q12
+function findLongestWord(str) {
+
+    var words = str.split(" ");
+    var longestWord = "";
+
+    for (var i = 0; i < words.length; i++) {
+
+        if (words[i].length > longestWord.length) {
+            longestWord = words[i];
+        }
+
+    }
+
+    return longestWord;
+}
+
+var sentence = "Web Development Tutorial";
+
+console.log(findLongestWord(sentence));
+*/
+
+
+/* Q13
+function countLetter(str, letter) {
+
+    var count = 0;
+
+    for (var i = 0; i < str.length; i++) {
+
+        if (str[i] === letter) {
+            count++;
+        }
+
+    }
+
+    return count;
+}
+
+var text = "JSResourceS.com";
+var letter = "o";
+
+console.log(countLetter(text, letter));
+*/
+
+
+/* Q14
+function calcCircumference(radius) {
+
+    var circumference = 2 * Math.PI * radius;
+
+    console.log("The circumference is " + circumference);
+
+}
+
+function calcArea(radius) {
+
+    var area = Math.PI * radius * radius;
+
+    console.log("The area is " + area);
+
+}
+
+var radius = +prompt("Enter circle radius:");
+
+calcCircumference(radius);
+calcArea(radius);
+*/
